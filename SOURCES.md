@@ -1,0 +1,6 @@
+| File | Title | Publisher | Published | Retrieved | Licence | URL |
+|------|-------|-----------|-----------|-----------|---------|-----|
+|`gov-ai-playbook.md` | Artificial Intelligence Playbook for the UK Government (HTML) | Government Digital Service | 10 Feb 2025 | 8 Dec 2026 | Open Government Licence v3.0, 8 Dec 2026 | https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html |
+| `nhs-ai-guidance.md` | NHS Artificial intelligence guidance | | | 8 Dec 2026 | Open Government Licence v3.0 https://data.england.nhs.uk/terms-conditions, 8 Dec 2026  | https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence |
+| `eu-ai-act-summary.md` | AI Act Summary | European Commission | Unknown | 8 Dec 2026 |  Creative Commons Attribution 4.0 International (CC BY 4.0) licence https://digital-strategy.ec.europa.eu/en/pages/legal-notice, 8 Dec 2026  | https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | 
+| `nhs-ai-ig-professionals.md` | NHS AI for Professionals | | | 8 Dec 2026 | Open Government Licence v3.0 https://data.england.nhs.uk/terms-conditions, 8 Dec 2026  | https://digital.nhs.uk/data-and-information/information-governance/guidance/artificial-intelligence/guidance-for-ig-professionals/ |

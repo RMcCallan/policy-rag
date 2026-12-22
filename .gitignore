@@ -5,6 +5,14 @@ build/
 dist/
 wheels/
 *.egg-info
-.env
+
 # Virtual environments
 .venv
+
+# Secrets and generated data
+.env
+chunks.json
+
+# NHS pages: licence not yet confirmed
+data/nhs-ai-guidance.md
+data/nhs-ai-ig-professionals.md
